@@ -3181,188 +3181,145 @@ input, select, textarea {
         margin: 0 !important;
         width: 100% !important;
     }
-	footer .icons a.fa-instagram {
-    display: inline-block !important;
-    background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    padding: 2px !important; /* Previene il taglio del gradiente sui bordi */
-    overflow: visible !important;
-}
-/* Styling Age Gate Overlay */
-.age-gate-overlay {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: rgba(0, 0, 0, 0.92); /* Sfondo scuro semi-trasparente */
-    z-index: 99999; /* Sovrapposto a tutto il resto del sito */
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    backdrop-filter: blur(5px);
+footer .icons a.fa-instagram {
+		display: inline-block !important;
+		background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+		-webkit-background-clip: text;
+		-webkit-text-fill-color: transparent;
+		padding: 2px !important;
+		overflow: visible !important;
+	}
 }
 
-.age-gate-box {
-    background: #ffffff;
-    padding: 2.5em;
-    border-radius: 8px;
-    text-align: center;
-    max-width: 450px;
-    width: 90%;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
-    color: #333333;
-}
-
-.age-gate-box h2 {
-    color: #333333;
-    margin-bottom: 0.5em;
-}
-
-.age-gate-box h3 {
-    margin: 1em 0;
-    font-size: 1.1em;
-}
-
-.age-gate-buttons {
-    display: flex;
-    justify-content: center;
-    gap: 15px;
-    margin-top: 1.5em;
-}
-
-.age-error-msg {
-    color: #dc3545;
-    font-weight: bold;
-    margin-top: 15px;
-}
-}
 /* ==========================================================================
    AGE GATE OPTIMIZED FOR MOBILE & DESKTOP
    ========================================================================== */
 .age-gate-overlay {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    height: 100dvh; /* Altezza dinamica per i browser mobile */
-    background-color: rgba(0, 0, 0, 0.94);
-    z-index: 99999;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 15px;
-    box-sizing: border-box;
-    backdrop-filter: blur(5px);
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100vw;
+	height: 100vh;
+	height: 100dvh;
+	background-color: rgba(0, 0, 0, 0.94);
+	z-index: 99999;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 15px;
+	box-sizing: border-box;
+	backdrop-filter: blur(5px);
 }
 
 .age-gate-box {
-    background: #ffffff;
-    padding: 2em 1.5em;
-    border-radius: 10px;
-    text-align: center;
-    width: 100%;
-    max-width: 420px;
-    max-height: 90vh;
-    overflow-y: auto;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
-    color: #333333;
-    box-sizing: border-box;
+	background: #ffffff;
+	padding: 2em 1.5em;
+	border-radius: 10px;
+	text-align: center;
+	width: 100%;
+	max-width: 420px;
+	max-height: 90vh;
+	overflow-y: auto;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+	color: #333333;
+	box-sizing: border-box;
 }
 
 .age-gate-box h2 {
-    color: #333333 !important;
-    font-size: 1.6em !important;
-    margin-bottom: 0.4em !important;
+	color: #333333 !important;
+	font-size: 1.6em !important;
+	margin-bottom: 0.4em !important;
 }
 
 .age-gate-box p {
-    font-size: 0.95em !important;
-    line-height: 1.4 !important;
-    margin-bottom: 1em !important;
-    color: #555555 !important;
+	font-size: 0.95em !important;
+	line-height: 1.4 !important;
+	margin-bottom: 1em !important;
+	color: #555555 !important;
 }
 
 .age-gate-box h3 {
-    margin: 0.8em 0 !important;
-    font-size: 1.1em !important;
-    color: #333333 !important;
+	margin: 0.8em 0 !important;
+	font-size: 1.1em !important;
+	color: #333333 !important;
 }
 
 .age-gate-buttons {
-    display: flex;
-    justify-content: center;
-    gap: 12px;
-    margin-top: 1.2em;
-    flex-wrap: wrap;
+	display: flex;
+	justify-content: center;
+	gap: 12px;
+	margin-top: 1.2em;
+	flex-wrap: wrap;
 }
 
 .age-gate-buttons .button {
-    min-width: 120px;
-    padding: 0 1.5em !important;
-    height: 2.8em !important;
-    line-height: 2.8em !important;
-    font-size: 0.9em !important;
+	min-width: 120px;
+	padding: 0 1.5em !important;
+	height: 2.8em !important;
+	line-height: 2.8em !important;
+	font-size: 0.9em !important;
 }
 
 .age-error-msg {
-    color: #dc3545 !important;
-    font-weight: bold;
-    margin-top: 15px;
-    font-size: 0.9em;
+	color: #dc3545 !important;
+	font-weight: bold;
+	margin-top: 15px;
+	font-size: 0.9em;
 }
 
-/* Adattamento specifico per schermi smartphone */
 @media screen and (max-width: 480px) {
-    .age-gate-box {
-        padding: 1.5em 1em;
-    }
-    
-    .age-gate-buttons {
-        flex-direction: column; /* Dispone i pulsanti uno sopra l'altro sui telefoni stretti */
-        width: 100%;
-    }
+	.age-gate-box {
+		padding: 1.5em 1em;
+	}
 
-    .age-gate-buttons .button {
-        width: 100% !important;
-        margin-bottom: 8px;
-    }
+	.age-gate-buttons {
+		flex-direction: column;
+		width: 100%;
+	}
+
+	.age-gate-buttons .button {
+		width: 100% !important;
+		margin-bottom: 8px;
+	}
 }
-/* Adattamento sfondo su smartphone */
-@media screen and (max-width: 736px) {
+
+/* ==========================================================================
+   HEADER & BACKGROUND MOBILE (Sotto bg.jpg, sopra la bottiglia)
+   ========================================================================== */
+@media screen and (max-width: 980px) {
 	html {
-		background-attachment: scroll, scroll;
-		background-size: auto, contain;
-		background-position: top left, center 12%;
-		background-repeat: repeat, no-repeat;
+		background: #3679a5 !important;
 	}
 
 	#header {
-		min-height: 75vh;
-		height: auto;
-		padding: 3em 1em;
+		background-color: #3679a5 !important;
+		background-image: url("../../images/bg.jpg") !important;
+		background-size: 100% auto !important;
+		background-position: center top !important;
+		background-repeat: no-repeat !important;
+		display: flex !important;
+		flex-direction: column !important;
+		justify-content: flex-end !important;
+		align-items: center !important;
+		height: auto !important;
+		padding: 58vw 1em 1.5em 1em !important;
 	}
 
-	#header:after {
-		display: none;
+	#header:after,
+	#header .container {
+		display: none !important;
 	}
 
 	#header header {
-		padding-bottom: 0;
-		width: 100%;
+		display: block !important;
+		width: 100% !important;
+		padding: 0 !important;
+		margin: 0 !important;
 	}
-}
-/* Sfondo ridimensionato ai lati con proporzioni mantenute e allineato in alto su mobile */
-@media screen and (max-width: 736px) {
-	html,
-	#header {
-		background-color: #3679a5 !important;
-		background-attachment: scroll, scroll !important;
-		background-image: url("images/overlay.png"), url("../../images/bg.jpg") !important;
-		background-size: auto, 100% auto !important;
-		background-position: top left, center top !important;
-		background-repeat: repeat, no-repeat !important;
+
+	#header header h1 {
+		font-size: 1.5em !important;
+		line-height: 1.3em !important;
+		color: #ffffff !important;
 	}
 }
