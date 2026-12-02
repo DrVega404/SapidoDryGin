@@ -13,6 +13,22 @@
     </head>
     <body class="is-preload">
 
+		<!-- Pop-up Age Gate -->
+		<div id="age-gate" class="age-gate-overlay">
+			<div class="age-gate-box">
+				<h2>Benvenuto</h2>
+				<p>Per accedere al nostro sito devi avere l'età legale per il consumo di alcolici.</p>
+				<h3>Hai almeno 18 anni?</h3>
+				<div class="age-gate-buttons">
+					<button id="age-yes" class="button primary">Sì, ho 18 anni</button>
+					<button id="age-no" class="button">No</button>
+				</div>
+				<p id="age-error" class="age-error-msg" style="display:none;">
+					Spiacenti, devi avere almeno 18 anni per accedere a questo sito.
+				</p>
+			</div>
+		</div>
+
         <!-- Header -->
             <section id="header">
                 <header class="major">
@@ -439,5 +455,6 @@ print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
 			<script>
 				document.getElementById("year").textContent = new Date().getFullYear();
 			</script>
+			<script src="assets/js/age-gate.js"></script>
 	</body>
 </html>

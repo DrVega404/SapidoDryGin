@@ -3330,3 +3330,39 @@ input, select, textarea {
         margin-bottom: 8px;
     }
 }
+/* Adattamento sfondo su smartphone */
+@media screen and (max-width: 736px) {
+	html {
+		background-attachment: scroll, scroll;
+		background-size: auto, contain;
+		background-position: top left, center 12%;
+		background-repeat: repeat, no-repeat;
+	}
+
+	#header {
+		min-height: 75vh;
+		height: auto;
+		padding: 3em 1em;
+	}
+
+	#header:after {
+		display: none;
+	}
+
+	#header header {
+		padding-bottom: 0;
+		width: 100%;
+	}
+}
+/* Sfondo ridimensionato ai lati con proporzioni mantenute e allineato in alto su mobile */
+@media screen and (max-width: 736px) {
+	html,
+	#header {
+		background-color: #3679a5 !important;
+		background-attachment: scroll, scroll !important;
+		background-image: url("images/overlay.png"), url("../../images/bg.jpg") !important;
+		background-size: auto, 100% auto !important;
+		background-position: top left, center top !important;
+		background-repeat: repeat, no-repeat !important;
+	}
+}
